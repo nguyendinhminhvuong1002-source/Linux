@@ -1,0 +1,6 @@
+.PHONY: rule1
+
+rule1:
+	gcc count.c -o count -pthread
+clean:
+	rm -rf count
